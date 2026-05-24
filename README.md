@@ -1,0 +1,1 @@
+This dataset is based on the 20 major action categories of MPII. It collects screenshots of the same action types from well-known games such as Red Dead Redemption 2, Call of Duty, Lies of P, and Outers Wilds, aiming to study the cross-domain action recognition ability.
